@@ -46,11 +46,11 @@ variableName : name of the variable you are trying to initialize.
 
 Functions in scala are written in following syntax
 
-```def functionName(variable1: <type>, variable1: <type> .....) : <return type> = {
+```def functionName(variable1: var1Type, variable1: var2Type> .....) : returnType = {
 
 ...
 ...
 ...
 ...
 
-}```
+}
