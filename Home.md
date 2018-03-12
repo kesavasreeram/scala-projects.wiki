@@ -59,4 +59,4 @@ def functionName(variable1: var1Type, variable1: var2Type> .....) : returnType =
 
 1. Each line of code written in Scala is an expression so every statement returns something. There is no needed to use a `return` keyword in Scala.
 2. Return type specified at the declaration of the function makes sure that the evaluated function will return the  expected type of variable.
-3. If return type is omitted, the compiler will evaluate the function definition and assign a superficial object type as the return type of the function.
+3. If return type is omitted, the compiler will evaluate the function definition and assign a common parent object type (if there are multiple object types eligible for return types) as the return type of the function.
